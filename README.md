@@ -10,6 +10,19 @@ Ica, Perú · Universidad Tecnológica del Perú
 
 </div>
 
+<table align="center">
+<tr>
+<th width="33%">Perfil</th>
+<th width="33%">Experiencia</th>
+<th width="33%">Actividad</th>
+</tr>
+<tr>
+<td align="center">Full-stack · React, TypeScript, Spring Boot</td>
+<td align="center">Proyectos en equipo con pull requests y revisión de código</td>
+<td align="center">315 commits · 89 PRs en el último año</td>
+</tr>
+</table>
+
 ### Sobre mí
 
 Estudiante de Ingeniería de Sistemas en la Universidad Tecnológica del Perú (UTP), sede Ica. Construyo soluciones prácticas y funcionales, desde el diseño de una base de datos hasta la interfaz que verá el usuario final. Me involucro en todo el ciclo: análisis, backend, frontend y despliegue.
