@@ -102,6 +102,17 @@ Sistema web comercial para cafetería con diseño responsive y dark mode. Backen
 
 </td>
 </tr>
+<tr>
+<td colspan="3" valign="top">
+
+<a href="https://github.com/Nicksssss-del/kuna"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Nicksssss-del&repo=kuna&theme=dracula&hide_border=true&border_radius=10&show_owner=true" width="33%" align="left"/></a>
+
+**KUNA** · <sub>Hackatón Comercio UTP · App móvil Android · Supabase</sub>
+
+App vecinal de servicios cercanos, ayuda solidaria y modo emergencia, diseñada para que la usen fácilmente adultos mayores. Desarrollada en 48 horas por el equipo **Ctrl+Future**, que **lideré**; trabajé en el frontend y las pruebas.
+
+</td>
+</tr>
 </table>
 
 <div align="center">
