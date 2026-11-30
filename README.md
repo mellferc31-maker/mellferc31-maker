@@ -1,12 +1,12 @@
-<!-- Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&text=Mell%20Ceron%20Alatrista&fontSize=48&fontColor=ffffff&desc=Ingenier%C3%ADa%20de%20Sistemas%20e%20Inform%C3%A1tica&descSize=20&descAlignY=72&color=0:1E1B4B,50:4C1D95,100:7C3AED" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:1E1B4B,100:5B21B6&text=Mell%20Ceron%20Alatrista&fontColor=ffffff&fontSize=46&fontAlignY=40&desc=Desarrolladora%20Full-Stack%20%C2%B7%20Ingenier%C3%ADa%20de%20Sistemas%20e%20Inform%C3%A1tica&descSize=18&descAlignY=70" width="100%"/>
 
 <div align="center">
 
-**Desarrollo Web & Mobile · Bases de Datos & Backend · Redes y Sistemas**
+**React · TypeScript · Spring Boot · PostgreSQL**
 
-<img src="https://img.shields.io/badge/Ica-Perú-7C3AED?style=for-the-badge&logo=googlemaps&logoColor=white"/>
-<img src="https://img.shields.io/badge/UTP-Ingeniería%20de%20Sistemas-7C3AED?style=for-the-badge&logo=academia&logoColor=white"/>
+Ica, Perú · Universidad Tecnológica del Perú
+
+**Disponible para prácticas pre-profesionales en desarrollo web y full-stack**
 
 </div>
 
@@ -120,5 +120,3 @@ Sistema web comercial para cafetería con diseño responsive y dark mode. Backen
 -->
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:7C3AED,50:4C1D95,100:1E1B4B" width="100%"/>
