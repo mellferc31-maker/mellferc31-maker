@@ -129,7 +129,12 @@ Sistema web comercial para cafetería con diseño responsive y dark mode. Backen
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mellferc31-maker&show_icons=true&include_all_commits=true&hide=stars,issues&hide_border=true&title_color=A855F7&icon_color=A855F7&ring_color=A855F7&text_color=333333&bg_color=ffffff00" height="170"/>
+<img src="https://github-readme-stats.vercel.app/api?username=mellferc31-maker&show_icons=true&include_all_commits=true&count_private=true&hide=stars,issues&hide_border=true&title_color=A855F7&icon_color=A855F7&ring_color=A855F7&text_color=333333&bg_color=ffffff00" height="170"/>
+<img src="https://streak-stats.demolab.com?user=mellferc31-maker&hide_border=true&background=FFFFFF00&ring=A855F7&fire=A855F7&currStreakLabel=A855F7&sideLabels=333333&currStreakNum=333333&sideNums=333333&dates=777777&stroke=E5D4F5&locale=es" height="170"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mellferc31-maker&hide_border=true&bg_color=ffffff00&color=6B4FA0&line=A855F7&point=8EA2E8&area=true&area_color=D4A5D9&title_color=A855F7&custom_title=Mi%20actividad%20en%20GitHub" width="100%"/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=mellferc31-maker&theme=flat&no-frame=true&no-bg=true&margin-w=8&rank=-C,-B,-UNKNOWN&row=1&column=6" width="100%"/>
 
 </div>
 
