@@ -74,42 +74,46 @@ Estudiante de Ingeniería de Sistemas en la Universidad Tecnológica del Perú (
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-<a href="https://github.com/abc-ale/Coockly"><img src="https://github-readme-stats.vercel.app/api/pin/?username=abc-ale&repo=Coockly&theme=dracula&hide_border=true&border_radius=10&show_owner=true" width="100%"/></a>
-
-**Cookly** · <sub>React Native · Expo · TypeScript</sub>
+### Cookly
+<sub>React Native · Expo · TypeScript</sub>
 
 Asistente de cocina inteligente con dataset de recetas peruanas: recálculo de porciones, conversión de unidades, buscador por ingredientes, modo cocina con temporizadores, chatbot y panel de administración.
 
-</td>
-<td width="33%" valign="top">
-
-<a href="https://github.com/Luaaa7/genlogs-backend"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Luaaa7&repo=genlogs-backend&theme=dracula&hide_border=true&border_radius=10&show_owner=true" width="100%"/></a>
-
-**GENLOGS S.A.C.** · <sub>React · TypeScript · Tailwind · Spring Boot · PostgreSQL</sub>
-
-Plataforma B2B de gestión comercial para repuestos industriales. Desarrollé el **módulo de Reportes** ([frontend](https://github.com/Luaaa7/genlogs-frontend)) y las **integraciones de búsqueda de precios** (backend).
+<a href="https://github.com/abc-ale/Coockly"><img src="https://img.shields.io/badge/Ver%20repositorio-2D2B55?style=flat-square&logo=github&logoColor=white"/></a>
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-<a href="https://github.com/mellferc31-maker/cafeteria-frontend"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mellferc31-maker&repo=cafeteria-frontend&theme=dracula&hide_border=true&border_radius=10&show_owner=true" width="100%"/></a>
+### GENLOGS S.A.C.
+<sub>React · TypeScript · Tailwind · Spring Boot · PostgreSQL</sub>
 
-**Bruma Café** · <sub>Java · Spring Boot · PostgreSQL · MongoDB</sub>
+Plataforma B2B de gestión comercial para repuestos industriales. Desarrollé el **módulo de Reportes** en el frontend y las **integraciones de búsqueda de precios** en el backend.
 
-Sistema web comercial para cafetería con diseño responsive y dark mode. Backend con JWT y control de accesos por rol; desarrollé los módulos de **Gastos** y **Reportes**.
+<a href="https://github.com/Luaaa7/genlogs-frontend"><img src="https://img.shields.io/badge/Frontend-2D2B55?style=flat-square&logo=github&logoColor=white"/></a> <a href="https://github.com/Luaaa7/genlogs-backend"><img src="https://img.shields.io/badge/Backend-2D2B55?style=flat-square&logo=github&logoColor=white"/></a>
 
 </td>
 </tr>
 <tr>
-<td colspan="3" valign="top">
+<td width="50%" valign="top">
 
-<a href="https://github.com/Nicksssss-del/kuna"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Nicksssss-del&repo=kuna&theme=dracula&hide_border=true&border_radius=10&show_owner=true" width="33%" align="left"/></a>
+### KUNA · Hackatón Comercio UTP
+<sub>App móvil Android · Supabase</sub>
 
-**KUNA** · <sub>Hackatón Comercio UTP · App móvil Android · Supabase</sub>
+App vecinal de servicios cercanos, ayuda solidaria y modo emergencia, pensada para adultos mayores. Desarrollada en 48 horas por el equipo **Ctrl+Future**, que **lideré**; trabajé en el frontend y las pruebas.
 
-App vecinal de servicios cercanos, ayuda solidaria y modo emergencia, diseñada para que la usen fácilmente adultos mayores. Desarrollada en 48 horas por el equipo **Ctrl+Future**, que **lideré**; trabajé en el frontend y las pruebas.
+<a href="https://github.com/Nicksssss-del/kuna"><img src="https://img.shields.io/badge/Ver%20repositorio-2D2B55?style=flat-square&logo=github&logoColor=white"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+### Bruma Café
+<sub>Java · Spring Boot · PostgreSQL · MongoDB</sub>
+
+Sistema web comercial para cafetería con diseño responsive y dark mode. Backend con JWT y control de accesos por rol; desarrollé los módulos de **Gastos** y **Reportes**.
+
+<a href="https://github.com/mellferc31-maker/cafeteria-frontend"><img src="https://img.shields.io/badge/Ver%20repositorio-2D2B55?style=flat-square&logo=github&logoColor=white"/></a>
 
 </td>
 </tr>
