@@ -110,15 +110,11 @@ Sistema web comercial para cafetería con diseño responsive y dark mode. Backen
 
 </div>
 
-### Estadísticas
+### Actividad
 
 <div align="center">
 
-<img src="https://www.gitskins.com/api/section/stats?username=mellferc31-maker&theme=dracula&style=aura" width="100%"/>
-
 <img src="https://www.gitskins.com/api/section/heatmap?username=mellferc31-maker&theme=dracula&style=aura" width="100%"/>
-
-<img src="https://www.gitskins.com/api/section/stack?username=mellferc31-maker&theme=dracula&style=aura" width="100%"/>
 
 </div>
 
