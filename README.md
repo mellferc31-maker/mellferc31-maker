@@ -5,14 +5,12 @@
 
 **Desarrollo Web & Mobile · Bases de Datos & Backend · Redes y Sistemas**
 
-🌎 Actualmente postulando a un programa de intercambio académico internacional
-
 <img src="https://img.shields.io/badge/Ica-Perú-A855F7?style=for-the-badge&logo=googlemaps&logoColor=white"/>
 <img src="https://img.shields.io/badge/UTP-Ingeniería%20de%20Sistemas-A855F7?style=for-the-badge&logo=academia&logoColor=white"/>
 
 </div>
 
-### 🚀 Sobre mí
+### Sobre mí
 
 Estudiante de Ingeniería de Sistemas en la Universidad Tecnológica del Perú (UTP), sede Ica. Construyo soluciones prácticas y funcionales, desde el diseño de una base de datos hasta la interfaz que verá el usuario final. Me involucro en todo el ciclo: análisis, backend, frontend y despliegue.
 
@@ -20,7 +18,7 @@ Estudiante de Ingeniería de Sistemas en la Universidad Tecnológica del Perú (
 <tr>
 <td width="50%" valign="top">
 
-#### 💡 Lo que me mueve
+#### Lo que me mueve
 
 - Resolver problemas reales con código limpio y funcional
 - Cuidar tanto la lógica del servidor como la experiencia visual
@@ -29,9 +27,8 @@ Estudiante de Ingeniería de Sistemas en la Universidad Tecnológica del Perú (
 </td>
 <td width="50%" valign="top">
 
-#### 🎯 Metas
+#### Metas
 
-- Vivir una experiencia de intercambio académico internacional
 - Profundizar en arquitectura de software y buenas prácticas
 - Seguir construyendo un portafolio sólido y variado
 
@@ -39,62 +36,48 @@ Estudiante de Ingeniería de Sistemas en la Universidad Tecnológica del Perú (
 </tr>
 </table>
 
-### 🛠️ Stack Tecnológico
+### Stack Tecnológico
 
-<div align="center">
+<table align="center">
+<tr>
+<td align="center" width="140"><b>Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap&theme=light" height="44"/></td>
+</tr>
+<tr>
+<td align="center"><b>Backend</b></td>
+<td><img src="https://skillicons.dev/icons?i=java,spring&theme=light" height="44"/></td>
+</tr>
+<tr>
+<td align="center"><b>Bases de datos</b></td>
+<td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=light" height="44"/>&nbsp;&nbsp;<sub>+ Oracle</sub></td>
+</tr>
+<tr>
+<td align="center"><b>Herramientas</b></td>
+<td><img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux&theme=light" height="44"/></td>
+</tr>
+</table>
 
-**Frontend & Lenguajes**
-
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
-
-**Backend & Bases de Datos**
-
-<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white"/>
-<img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-
-**Herramientas**
-
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-
-</div>
-
-### 📂 Proyectos Destacados
+### Proyectos Destacados
 
 <table>
 <tr>
 <td width="33%" valign="top" align="center">
 
-#### [🍳 Cookly](https://github.com/abc-ale/Coockly)
+#### [Cookly](https://github.com/abc-ale/Coockly)
 
 <sub>React Native · Expo · TypeScript</sub>
 
 </td>
 <td width="33%" valign="top" align="center">
 
-#### [🏭 GENLOGS S.A.C.](https://github.com/Luaaa7/genlogs-backend)
+#### [GENLOGS S.A.C.](https://github.com/Luaaa7/genlogs-backend)
 
 <sub>React · Vite · TypeScript · Tailwind · Spring Boot · PostgreSQL</sub>
 
 </td>
 <td width="33%" valign="top" align="center">
 
-#### [☕ Bruma Café](https://github.com/mellferc31-maker/cafeteria-frontend)
+#### [Bruma Café](https://github.com/mellferc31-maker/cafeteria-frontend)
 
 <sub>Java · Spring Boot · PostgreSQL · MongoDB</sub>
 
@@ -125,20 +108,19 @@ Sistema web comercial para cafetería con diseño responsive y dark mode. Backen
 
 </div>
 
-### 📊 Estadísticas
+### Estadísticas
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mellferc31-maker&show_icons=true&include_all_commits=true&count_private=true&hide=stars,issues&hide_border=true&title_color=A855F7&icon_color=A855F7&ring_color=A855F7&text_color=333333&bg_color=ffffff00" height="170"/>
-<img src="https://streak-stats.demolab.com?user=mellferc31-maker&hide_border=true&background=FFFFFF00&ring=A855F7&fire=A855F7&currStreakLabel=A855F7&sideLabels=333333&currStreakNum=333333&sideNums=333333&dates=777777&stroke=E5D4F5&locale=es" height="170"/>
+<img src="https://www.gitskins.com/api/section/stats?username=mellferc31-maker&theme=pastel&style=aura" width="100%"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mellferc31-maker&hide_border=true&bg_color=ffffff00&color=6B4FA0&line=A855F7&point=8EA2E8&area=true&area_color=D4A5D9&title_color=A855F7&custom_title=Mi%20actividad%20en%20GitHub" width="100%"/>
+<img src="https://www.gitskins.com/api/section/heatmap?username=mellferc31-maker&theme=pastel&style=aura" width="100%"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=mellferc31-maker&theme=flat&no-frame=true&no-bg=true&margin-w=8&rank=-C,-B,-UNKNOWN&row=1&column=6" width="100%"/>
+<img src="https://www.gitskins.com/api/section/stack?username=mellferc31-maker&theme=pastel&style=aura" width="100%"/>
 
 </div>
 
-### 📫 Contacto
+### Contacto
 
 <div align="center">
 
