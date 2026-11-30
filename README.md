@@ -123,9 +123,7 @@ Sistema web comercial para cafetería con diseño responsive y dark mode. Backen
 <div align="center">
 
 <a href="https://github.com/mellferc31-maker"><img src="https://img.shields.io/badge/GitHub-mellferc31--maker-7C3AED?style=for-the-badge&logo=github&logoColor=white"/></a>
-<!-- Descomenta y completa los que quieras mostrar:
-<a href="mailto:TU_CORREO@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/TU_USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
--->
+<a href="https://www.linkedin.com/in/mell-fernanda-ceron-alatrista-bb0141371/"><img src="https://img.shields.io/badge/LinkedIn-Mell%20Ceron%20Alatrista-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:mellferc31@gmail.com"><img src="https://img.shields.io/badge/Email-mellferc31%40gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
